@@ -1,6 +1,6 @@
 {
   "success": true,
-  "lastUpdated": "2026-12-26T02:03:14.680Z",
+  "lastUpdated": "2026-12-26T08:29:59.360Z",
   "constituencies": {
     "35": {
       "success": true,
@@ -10,7 +10,7 @@
       "totalRounds": 27,
       "roundProgress": 100,
       "lastUpdated": "11:06 pm On 09/10/2026",
-      "timestamp": "2026-12-26T02:03:14.032Z",
+      "timestamp": "2026-12-26T08:29:58.672Z",
       "totalVotesCounted": 185292,
       "leadMargin": 20040,
       "leadingCandidate": {
@@ -363,7 +363,7 @@
       "acId": "35",
       "acName": "Madurantakam",
       "sourceUrl": "https://results.eci.gov.in/ResultAcByeOct2026/candidateswise-S2235.htm",
-      "fetchedAt": "2026-12-26T02:03:14.032Z"
+      "fetchedAt": "2026-12-26T08:29:58.672Z"
     },
     "101": {
       "success": true,
@@ -373,7 +373,7 @@
       "totalRounds": 23,
       "roundProgress": 100,
       "lastUpdated": "11:06 pm On 09/10/2026",
-      "timestamp": "2026-12-26T02:03:14.680Z",
+      "timestamp": "2026-12-26T08:29:59.360Z",
       "totalVotesCounted": 180532,
       "leadMargin": 9471,
       "leadingCandidate": {
@@ -666,7 +666,7 @@
       "acId": "101",
       "acName": "Dharapuram",
       "sourceUrl": "https://results.eci.gov.in/ResultAcByeOct2026/candidateswise-S22101.htm",
-      "fetchedAt": "2026-12-26T02:03:14.680Z"
+      "fetchedAt": "2026-12-26T08:29:59.360Z"
     }
   },
   "data": {
@@ -677,7 +677,7 @@
     "totalRounds": 23,
     "roundProgress": 100,
     "lastUpdated": "11:06 pm On 09/10/2026",
-    "timestamp": "2026-12-26T02:03:14.680Z",
+    "timestamp": "2026-12-26T08:29:59.360Z",
     "totalVotesCounted": 180532,
     "leadMargin": 9471,
     "leadingCandidate": {
@@ -970,6 +970,6 @@
     "acId": "101",
     "acName": "Dharapuram",
     "sourceUrl": "https://results.eci.gov.in/ResultAcByeOct2026/candidateswise-S22101.htm",
-    "fetchedAt": "2026-12-26T02:03:14.680Z"
+    "fetchedAt": "2026-12-26T08:29:59.360Z"
   }
 }
